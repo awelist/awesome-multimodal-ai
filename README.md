@@ -71,6 +71,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [OpenAI Sora](https://openai.com/sora) – High-fidelity generative video model.
 - [Stable Video Diffusion](https://github.com/Stability-AI/stable-video-diffusion) – Diffusion-based video generation.
 - [Runway Gen-2](https://runwayml.com/) – Commercial multimodal video generation engine.
+- [Kling AI](https://kling.ai/) — Multimodal video, image, storyboard, and motion generation platform with REST API and OAuth 2.1 MCP.
 - [VideoCLIP](https://github.com/facebookresearch/fairseq/tree/main/examples/video) – Video–text embedding framework.
 - [V-JEPA](https://github.com/facebookresearch/jepa) – Video joint embedding predictive architecture.
 
